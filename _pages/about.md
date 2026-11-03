@@ -95,8 +95,8 @@ Selected articles published on the WeChat account **工心应援会** include:
 ## <i class="fas fa-fw fa-file-alt section-icon section-icon--cv" aria-hidden="true"></i> CV
 {: .section-heading .section-heading--cv}
 
-- [Download my English CV]({{ '/files/MAQi_CV_en.pdf' | relative_url }})
-- [下载中文简历]({{ '/files/MAQi_resume_cn.pdf' | relative_url }})
+- [Download my English CV]({{ '/files/MAQi_CV_EN.pdf' | relative_url }})
+- [下载中文简历]({{ '/files/MAQi_CV_CN.pdf' | relative_url }})
 
 <span class="anchor" id="skills"></span>
 

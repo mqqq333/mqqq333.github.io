@@ -173,7 +173,7 @@ bundle exec jekyll build
 - Projects 当前包括 HemiSpec、Cortex Visualization Skill、Subcortex Visualization Skill、DecodeWM 和 LorewormGu。
 - Writing：homepage 使用静态卡片展示 `阿瞒的脑洞` 的头像、简介、官方关注二维码和扫码说明；卡片下方继续保留明确归属于 `工心应援会` 的三篇英文文章清单。profile 是缩写版，展示 `阿瞒的脑洞` 简介、180px 二维码、扫码说明和 homepage Writing 锚点链接，不展示 `工心应援会` 清单。
 - TOEFL 固定写法：`TOEFL iBT: 5/6 (100/120)`。
-- CV 下载文件：`files/MAQi_CV_en.pdf` 和 `files/MAQi_resume_cn.pdf`。简历源文件在仓库外；如需重新生成，原始工作目录曾为 `C:\Users\mqqq3333\Desktop\my_info\resume-master`，不要把该目录整体复制进仓库。
+- CV 下载文件：`files/MAQi_CV_EN.pdf` 和 `files/MAQi_CV_CN.pdf`。简历源文件在仓库外；如需重新生成，原始工作目录曾为 `C:\Users\mqqq3333\Desktop\my_info\resume-master`，不要把该目录整体复制进仓库。
 - 目前没有 Google Scholar 链接，不要自行编造账号或统计。
 
 ## 5. Homepage 资源和视觉约定
