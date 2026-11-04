@@ -11,9 +11,9 @@ author_profile: true
 
 <span class="anchor" id="about-me"></span>
 
-I am **MA Qi (马琦)**, an incoming **M.A. student in Computational Linguistics** at [Heidelberg University](https://www.cl.uni-heidelberg.de/english/), starting in the **winter semester 2026/27**.
+I am **MA Qi (马琦)**, a first-year **M.A. student in Computational Linguistics** at [Heidelberg University](https://www.cl.uni-heidelberg.de/english/), where I started in the **winter semester 2026/27**.
 
-I currently work as a research assistant at the [Cognomics Lab](https://github.com/cognomicslab), [Zhejiang University](http://www.psych.zju.edu.cn/psychen/main.htm), led by [Xiang-Zhen Kong (孔祥祯)](https://person.zju.edu.cn/konglab). My work sits at the intersection of **computational neuroscience, structural neuroimaging, brain hemispheric lateralization, and generative modeling**.
+From Jul 2025 to Oct 2026, I worked as a research assistant at the [Cognomics Lab](https://github.com/cognomicslab), [Zhejiang University](http://www.psych.zju.edu.cn/psychen/main.htm), led by [Xiang-Zhen Kong (孔祥祯)](https://person.zju.edu.cn/konglab). My work sits at the intersection of **computational neuroscience, structural neuroimaging, brain hemispheric lateralization, and generative modeling**.
 
 I build reproducible research workflows and software for neuroimaging analysis, with an emphasis on interpretable validation, careful statistical testing, and tools that other researchers can install and reuse.
 
@@ -22,6 +22,7 @@ I build reproducible research workflows and software for neuroimaging analysis, 
 ## <i class="fas fa-fw fa-newspaper section-icon section-icon--news" aria-hidden="true"></i> News
 {: .section-heading .section-heading--news}
 
+- *Oct 2026*: Started the M.A. in Computational Linguistics at [Heidelberg University](https://www.cl.uni-heidelberg.de/english/).
 - *Sep 2026*: Admitted to the M.A. in Computational Linguistics at [Heidelberg University](https://www.cl.uni-heidelberg.de/english/) for the winter semester 2026/27.
 - *2026*: Developing HemiSpec and related cortical/subcortical visualization workflows for reproducible neuroimaging research.
 - *Jul 2025*: Joined the Cognomics Lab at [Zhejiang University](http://www.psych.zju.edu.cn/psychen/main.htm) as a research assistant.
@@ -40,10 +41,6 @@ Multicenter structural MRI analysis of 948 participants across five sites using 
 
 Research in progress at the Cognomics Lab on whether cross-hemisphere reconstruction residuals capture distributed structural information related to handedness beyond conventional gray-matter asymmetry indices. The accompanying manuscript is **in preparation**.
 
-### Operator-corrector validation of residual measures
-
-An ongoing extension of the cross-hemisphere framework that evaluates operator-corrected residual measures across demographic, behavioral, and disease-related validation settings. This work is **in preparation**; detailed results will be shared after methodological and manuscript review.
-
 <span class="anchor" id="projects"></span>
 
 ## <i class="fas fa-fw fa-project-diagram section-icon section-icon--projects" aria-hidden="true"></i> Projects
@@ -59,7 +56,7 @@ An ongoing extension of the cross-hemisphere framework that evaluates operator-c
 ## <i class="fas fa-fw fa-graduation-cap section-icon section-icon--education" aria-hidden="true"></i> Education
 {: .section-heading .section-heading--education}
 
-- **[Heidelberg University](https://www.cl.uni-heidelberg.de/english/)**, Master of Arts (M.A.) in Computational Linguistics, Heidelberg, Germany. Incoming, winter semester 2026/27.
+- **[Heidelberg University](https://www.cl.uni-heidelberg.de/english/)**, Master of Arts (M.A.) in Computational Linguistics, Heidelberg, Germany, Oct 2026--Present.
 - **[Zhejiang University](http://www.psych.zju.edu.cn/psychen/main.htm)**, Bachelor of Science in Psychology, Hangzhou, China, Sep 2021--Jul 2025.
 
 <span class="anchor" id="writing"></span>

@@ -160,16 +160,15 @@ bundle exec jekyll build
 ## 4. Homepage 内容事实
 
 - 姓名：`MA Qi (马琦)`。
-- 当前侧栏身份：Incoming M.A. Student in Computational Linguistics, Heidelberg University.；正文仍保留当前 Cognomics Lab research assistant 经历。
+- 当前侧栏身份：M.A. Student in Computational Linguistics, Heidelberg University.（2026-11 起为一年级在读）；正文将 Cognomics Lab research assistant 经历写为过去时（Jul 2025 至 Oct 2026）。
 - 正文介绍中保留 Cognomics Lab 和 Xiang-Zhen Kong (孔祥祯) 的链接；profile 中不放单独的 `PI:` 行。
-- 位置：`Hangzhou, China`，不要再加 `Zhejiang`，以免侧栏换行溢出；尚未确认迁居，不提前改成 Heidelberg。
+- 位置：`Heidelberg, Germany`（用户已确认在海德堡大学在读）。
 - 研究主线：计算神经科学、结构神经影像、脑半球偏侧化、跨半球重建和生成模型。
-- News 按从新到旧排列；最新条目为 Sep 2026 获海德堡大学 M.A. Computational Linguistics 录取（winter semester 2026/27），另保留 2026 项目开发和 Jul 2025 的既有条目。
-- Education 首项为 Heidelberg University, Master of Arts (M.A.) in Computational Linguistics, incoming, winter semester 2026/27；其次为浙江大学心理学学士经历。不推算毕业时间。
-- Research 当前有三个项目：
+- News 按从新到旧排列；最新条目为 Oct 2026 开始海德堡大学 M.A. Computational Linguistics 学习，其次为 Sep 2026 获录取（winter semester 2026/27），另保留 2026 项目开发和 Jul 2025 的既有条目。
+- Education 首项为 Heidelberg University, Master of Arts (M.A.) in Computational Linguistics, Oct 2026--Present；其次为浙江大学心理学学士经历。不推算毕业时间。
+- Research 当前有两个项目（Operator-corrector validation 条目已于 2026-11-05 按用户要求删除，不要恢复）：
   1. Cross-Hemisphere Reconstruction-Derived Neuroanatomical Specificity in Schizophrenia：homepage 和 profile 均使用简洁表述，即 5 个站点、948 名受试者、ANS/RNS、多尺度组间差异、临床及认知关联和疾病分类；稿件状态为 `in preparation`。不要自行恢复主页此前展开的 Delta AUC 和 q 值。
   2. Cross-hemisphere reconstruction and handedness：研究重建残差与利手性的关系，状态为 `in preparation`。
-  3. Operator-corrector validation of residual measures：跨人口学、行为和疾病场景验证校正残差，状态为 `in preparation`。
 - Projects 当前包括 HemiSpec、Cortex Visualization Skill、Subcortex Visualization Skill、DecodeWM 和 LorewormGu。
 - Writing：homepage 使用静态卡片展示 `阿瞒的脑洞` 的头像、简介、官方关注二维码和扫码说明；卡片下方继续保留明确归属于 `工心应援会` 的三篇英文文章清单。profile 是缩写版，展示 `阿瞒的脑洞` 简介、180px 二维码、扫码说明和 homepage Writing 锚点链接，不展示 `工心应援会` 清单。
 - TOEFL 固定写法：`TOEFL iBT: 5/6 (100/120)`。
