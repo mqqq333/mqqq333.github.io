@@ -11,7 +11,7 @@ author_profile: true
 
 <span class="anchor" id="about-me"></span>
 
-I am **MA Qi (马琦)**, a first-year **M.A. student in Computational Linguistics** at [Heidelberg University](https://www.cl.uni-heidelberg.de/english/), where I started in the **winter semester 2026/27**.
+I am **MA Qi (马琦)**, a first-year **M.A. student in Computational Linguistics** at [Heidelberg University](https://www.cl.uni-heidelberg.de/english/), where I started in the **winter semester 2026/27**. Since Oct 2026, I have also worked part-time as a **cognitive brain--computer interface (cBCI) intern** at Shanghai Kongshanci Technology Co., Ltd.
 
 From Jul 2025 to Oct 2026, I worked as a research assistant at the [Cognomics Lab](https://github.com/cognomicslab), [Zhejiang University](http://www.psych.zju.edu.cn/psychen/main.htm), led by [Xiang-Zhen Kong (孔祥祯)](https://person.zju.edu.cn/konglab). My work sits at the intersection of **computational neuroscience, structural neuroimaging, brain hemispheric lateralization, and generative modeling**.
 
@@ -22,6 +22,7 @@ I build reproducible research workflows and software for neuroimaging analysis, 
 ## <i class="fas fa-fw fa-newspaper section-icon section-icon--news" aria-hidden="true"></i> News
 {: .section-heading .section-heading--news}
 
+- *Oct 2026*: Joined Shanghai Kongshanci Technology Co., Ltd. as a part-time cBCI intern, working on cBCI research and development.
 - *Oct 2026*: Started the M.A. in Computational Linguistics at [Heidelberg University](https://www.cl.uni-heidelberg.de/english/).
 - *Sep 2026*: Admitted to the M.A. in Computational Linguistics at [Heidelberg University](https://www.cl.uni-heidelberg.de/english/) for the winter semester 2026/27.
 - *2026*: Developing HemiSpec and related cortical/subcortical visualization workflows for reproducible neuroimaging research.
@@ -32,6 +33,14 @@ I build reproducible research workflows and software for neuroimaging analysis, 
 
 ## <i class="fas fa-fw fa-microscope section-icon section-icon--research" aria-hidden="true"></i> Research
 {: .section-heading .section-heading--research}
+
+### Appeal to Authority in Open-Weight LLMs across Post-Training Stages
+
+Course project (*Disenchanting AI*, Heidelberg University, Oct 2026--present). I test whether appeal-to-authority cues (expert field matching vs. not matching the claim) shift open-weight LLMs' judgments of arguments. I compare publicly released checkpoints across post-training stages (base, SFT, DPO, Instruct) using logit-based scoring rather than generated text, and analyze hidden states with linear probes and activation patching. **Preliminary finding:** the effect is weak in base models, stronger after post-training, and distributed across layers.
+
+### Document Layout and Vision-Language Model Judgments
+
+Course project (Heidelberg University, Oct 2026--present). Keeping the document text unchanged and varying only the letterhead layout, I test whether vision-language models (VLMs) change their judgments of the same statement.
 
 ### Cross-Hemisphere Reconstruction-Derived Neuroanatomical Specificity in Schizophrenia
 
@@ -100,11 +109,11 @@ Selected articles published on the WeChat account **工心应援会** include:
 ## <i class="fas fa-fw fa-code section-icon section-icon--skills" aria-hidden="true"></i> Skills
 {: .section-heading .section-heading--skills}
 
-Python, PyTorch, machine learning, deep learning, structural and task-fMRI analysis, neuroimaging visualization, statistical modeling, reproducible research software, Git/GitHub, and LaTeX.
+Python, C, PyTorch, machine learning, deep learning, structural and task-fMRI analysis, neuroimaging visualization, statistical modeling, reproducible research software, Linux (basic), Slurm, Git/GitHub, and LaTeX.
 
 <span class="anchor" id="languages"></span>
 
 ## <i class="fas fa-fw fa-language section-icon section-icon--languages" aria-hidden="true"></i> Languages
 {: .section-heading .section-heading--languages}
 
-TOEFL iBT: 5/6 (100/120).
+TOEFL iBT: 5/6 (100/120; CEFR C1).
