@@ -10,6 +10,7 @@
 - 简历改动：电话改为德国号码；新增工作经历「上海空山慈科技有限公司｜cBCI 实习生（兼职）」，2026.10 起；科研经历顶部新增两个海德堡课程项目（Disenchanting AI 诉诸权威 × 后训练阶段；DocumentAI 版面 × VLM 判断）；技能加入 PyTorch，Linux 写作 Linux (basic)；TOEFL 加 CEFR C1；英文版页边距调到 top 0.35in / bottom 0.3in，公众号一条要点精简。中英文各两页。
 - 主页正文改动：简介加一句 cBCI 兼职实习；News 新增 Oct 2026 加入空山慈；Research 顶部新增上述两个课程项目（Disenchanting AI 标注为 preliminary finding）；Skills 加入 C、Linux (basic)、Slurm；Languages 加 CEFR C1。
 - 验证：`JEKYLL_NO_BUNDLER_REQUIRE=1` 替代构建通过，`files/` 与 `_site/files/` PDF 哈希一致。
+- **主页版 CV 不放电话**（用户决定）：主页 `files/` 用 `cv_latex\make_web_cv.py` 由 EPFL 版生成 `resume_{en,zh}_web.pdf`，只删电话行，其余与投递版一致；投递版保留 +49 号码。
 
 ## 2026-10-18 简历审核建议落实
 
