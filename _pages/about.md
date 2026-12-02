@@ -13,7 +13,7 @@ author_profile: true
 
 I am **MA Qi (马琦)**, a first-year **M.A. student in Computational Linguistics** at [Heidelberg University](https://www.cl.uni-heidelberg.de/english/), where I started in the **winter semester 2026/27**. Since Oct 2026, I have also worked part-time as a **cognitive brain--computer interface (cBCI) intern** at Shanghai Kongshanci Technology Co., Ltd.
 
-From Jul 2025 to Oct 2026, I worked as a research assistant at the [Cognomics Lab](https://github.com/cognomicslab), [Zhejiang University](http://www.psych.zju.edu.cn/psychen/main.htm), led by [Xiang-Zhen Kong (孔祥祯)](https://person.zju.edu.cn/konglab). My work sits at the intersection of **computational neuroscience, structural neuroimaging, brain hemispheric lateralization, and generative modeling**.
+I received my **B.S. in Psychology** from [Zhejiang University](http://www.psych.zju.edu.cn/psychen/main.htm) in 2025. From Jul 2025 to Oct 2026, I worked as a research assistant at the [Cognomics Lab](https://github.com/cognomicslab), Zhejiang University, led by [Xiang-Zhen Kong (孔祥祯)](https://person.zju.edu.cn/konglab). My work sits at the intersection of **computational neuroscience, structural neuroimaging, brain hemispheric lateralization, and generative modeling**.
 
 I build reproducible research workflows and software for neuroimaging analysis, with an emphasis on interpretable validation, careful statistical testing, and tools that other researchers can install and reuse.
 
